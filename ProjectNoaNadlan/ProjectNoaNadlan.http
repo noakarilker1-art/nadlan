@@ -1,0 +1,6 @@
+@ProjectNoaNadlan_HostAddress = http://localhost:5277
+
+GET {{ProjectNoaNadlan_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
